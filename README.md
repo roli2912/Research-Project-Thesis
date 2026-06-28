@@ -29,9 +29,7 @@ on a single 900-image dataset.
 
 ```
 .
-├── Paper.pdf                          ← the submission
 ├── README.md                          ← this file
-├── LICENSE                            ← MIT
 ├── requirements.txt                   ← Python dependencies
 ├── scripts/
 │   ├── pipeline.py                    ← SAM / MedSAM / CLIP utilities
