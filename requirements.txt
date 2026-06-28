@@ -1,0 +1,30 @@
+# Core ML stack
+# PyTorch 2.1+ ships MPS support that's robust enough for SAM / MedSAM inference
+# and small-scale fine-tuning on Apple Silicon.
+torch>=2.1.0
+torchvision>=0.16.0
+
+# SAM (original, not SAM2). MedSAM uses the same ViT-B architecture and loads
+# via this library — same predictor code, different .pth checkpoint.
+# If pip can't resolve the package on PyPI, install from GitHub:
+#   pip install git+https://github.com/facebookresearch/segment-anything.git
+segment-anything>=1.0
+
+# CLIP via HuggingFace (only needed for the SAM+CLIP ablation; the core
+# medical-segmentation path doesn't use CLIP).
+transformers>=4.37.0
+
+# Image I/O and processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0,<2.0
+matplotlib>=3.7.0
+
+# Utility
+tqdm>=4.66.0
+requests>=2.31.0
+pandas>=2.0.0
+
+# Google Drive download (used by scripts/download_medsam.py to fetch the
+# MedSAM checkpoint from the Wang Lab's official release).
+gdown>=5.1.0

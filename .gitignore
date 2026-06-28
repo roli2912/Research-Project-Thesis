@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.python-version
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.snm
+*.nav
+*.lof
+*.lot
+pass*.log
+comment.cut
+
+# Large model checkpoints — fetched at setup time via scripts/download_*.py
+checkpoints/*.pth
+checkpoints/*.bin
+
+# Datasets — fetched at setup time via scripts/download_kvasir.py
+data/kvasir-seg/
+
+# Per-image eval outputs (regenerable; small CSV summaries are kept under results/)
+outputs/kvasir/*/predictions/
+outputs/kvasir/*/overlays/
+
+# Stale / superseded
+full_results_table_e3.png
+zero_shot_results_table.png
+finetune_e10_curves.png
+failure_modes_e10.png
+per_quartile_bar_chart.png
+within_run_epoch_curve.png
+
+# Private documents not for the public repo
+OneDrive_*/
+Students Manual - Research Component.pdf
+SAM-CLIP_Project_Plan.docx
+Thesis_Proposal_Draft.docx
+Thesis_Proposal_Draft.tex
+supervisor_*.md
